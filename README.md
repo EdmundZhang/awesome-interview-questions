@@ -660,6 +660,10 @@ Please read the [contribution guidelines](contributing.md) or [creating a list g
 * [160+ Data Science Interview Questions](https://hackernoon.com/160-data-science-interview-questions-415s3y2a)
 * [Top Data Science Interview Questions](https://www.interviewbit.com/data-science-interview-questions/) 
 
+## Finance / Compliance / Fraud
+
+* [Fraud, Risk & AML Interview Question Bank](https://github.com/EdmundZhang/aml-risk-interview-bank) - 909 de-duplicated interview questions reported by candidates for fraud, risk and anti-money-laundering roles, classified by seniority tier and domain, with the six patterns that come out of them. Open dataset (MIT / CC BY 4.0).
+
 ### License
 
 [![CC0](https://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
